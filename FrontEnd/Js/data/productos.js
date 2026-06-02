@@ -892,7 +892,8 @@ const productos = {
         {
             id: 1,
             nombre: "Tuberia Aluminizada 01",
-            precio: 0.00,
+            tamano_tubo: "1 1/2 Pulgadas - 1.5 mm de Espesor",
+            precio: 15000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_01/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_01/main.jpg"
@@ -903,7 +904,8 @@ const productos = {
         {
             id: 2,
             nombre: "Tuberia Aluminizada 02",
-            precio: 0.00,
+            tamano_tubo: "1 3/4 Pulgadas - 1.5 mm de Espesor",
+            precio: 18000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_02/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_02/main.jpg"
@@ -914,7 +916,8 @@ const productos = {
         {
             id: 3,
             nombre: "Tuberia Aluminizada 03",
-            precio: 0.00,
+            tamano_tubo: "2 Pulgadas - 1.5 mm de Espesor",
+            precio: 20000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_03/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_03/main.jpg"
@@ -925,7 +928,8 @@ const productos = {
         {
             id: 4,
             nombre: "Tuberia Aluminizada 04",
-            precio: 0.00,
+            tamano_tubo: "2 1/4 Pulgadas - 1.5 mm de Espesor",
+            precio: 23000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_04/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_04/main.jpg"
@@ -936,7 +940,8 @@ const productos = {
         {
             id: 5,
             nombre: "Tuberia Aluminizada 05",
-            precio: 0.00,
+            tamano_tubo: "2 1/2 Pulgadas - 1.5 mm de Espesor",
+            precio: 25000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_05/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_05/main.jpg"
@@ -947,7 +952,8 @@ const productos = {
         {
             id: 6,
             nombre: "Tuberia Aluminizada 06",
-            precio: 0.00,
+            tamano_tubo: "3 Pulgadas - 1.5 mm de Espesor",
+            precio: 30000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_06/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_06/main.jpg"
@@ -958,7 +964,8 @@ const productos = {
         {
             id: 7,
             nombre: "Tuberia Aluminizada 07",
-            precio: 0.00,
+            tamano_tubo: "4 Pulgadas - 1.5 mm de Espesor",
+            precio: 40000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_07/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_07/main.jpg"
@@ -969,87 +976,11 @@ const productos = {
         {
             id: 8,
             nombre: "Tuberia Aluminizada 08",
-            precio: 0.00,
+            tamano_tubo: "5 Pulgadas - 1.5 mm de Espesor",
+            precio: 45000.00,
             imagen: "../Img/TuberiaAluminizada/Tuberia_08/main.jpg",
             imagenes: [
                 "../Img/TuberiaAluminizada/Tuberia_08/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 9,
-            nombre: "Tuberia Aluminizada 09",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_09/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_09/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 10,
-            nombre: "Tuberia Aluminizada 10",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_10/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_10/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 11,
-            nombre: "Tuberia Aluminizada 11",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_11/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_11/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 12,
-            nombre: "Tuberia Aluminizada 12",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_12/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_12/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 13,
-            nombre: "Tuberia Aluminizada 13",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_13/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_13/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 14,
-            nombre: "Tuberia Aluminizada 14",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_14/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_14/main.jpg"
-            ],
-            descripcion: "Espacio reservado para agregar la información de este producto.",
-            especificaciones: {}
-        },
-        {
-            id: 15,
-            nombre: "Tuberia Aluminizada 15",
-            precio: 0.00,
-            imagen: "../Img/TuberiaAluminizada/Tuberia_15/main.jpg",
-            imagenes: [
-                "../Img/TuberiaAluminizada/Tuberia_15/main.jpg"
             ],
             descripcion: "Espacio reservado para agregar la información de este producto.",
             especificaciones: {}
@@ -1058,52 +989,38 @@ const productos = {
     Extras: [
         {
             id: 13,
-            nombre: "Tips de Escape Cromado",
-            precio: 179.99,
-            imagen: "../Img/Extras/tips1.jpg",
+            nombre: "Segueta para Corte de Tuberia",
+            precio: 1500.00,
+            imagen: "../Img/Extras/SeguetaSola.png",
             imagenes: [
-                "../Img/Extras/tips1.jpg"
+                "../Img/Extras/SeguetaSola.png"
             ],
-            descripcion: "Set de tips de escape cromados. Acabado espejo de alta calidad. Mejora la apariencia del vehículo.",
+            descripcion: "Segueta para corte de tubería.",
             especificaciones: {
-                material: "Acero Cromado",
-                diametro_salida: "3.5 pulgadas",
-                acabado: "Cromado Espejo",
-                largo: "12 cm"
+                material: "Bi-Metal",
+                largo: "152 Milimetros",
+                ancho: "19 Milimetros",
+                grosor: "1.27 Milimetros",
+                espacio_entre_dientes: "14 TPI"
             }
         },
         {
             id: 14,
-            nombre: "Protector de Mofle",
-            precio: 49.99,
-            imagen: "../Img/Extras/protector1.jpg",
+            nombre: "Caja de Seguetas para Corte de Tuberia - 25 Unidades",
+            precio: 32000.00,
+            imagen: "../Img/Extras/SeguetaCaja.png",
             imagenes: [
-                "../Img/Extras/protector1.jpg"
+                "../Img/Extras/SeguetaCaja.png"
             ],
-            descripcion: "Protector térmico para mofle. Evita quemaduras y protege la zona inferior del vehículo.",
+            descripcion: "Caja de seguetas para corte de tubería. Incluye 25 cada caja.",
             especificaciones: {
-                material: "Aluminio + Malla",
-                largo: "80 cm",
-                ancho: "25 cm",
-                temperatura_max: "800°C"
+                material: "Bi-Metal",
+                largo: "152 Milimetros",
+                ancho: "19 Milimetros",
+                grosor: "1.27 Milimetros",
+                espacio_entre_dientes: "14 TPI"
             }
         },
-        {
-            id: 15,
-            nombre: "Spacer y Adaptadores",
-            precio: 34.99,
-            imagen: "../Img/Extras/adaptadores1.jpg",
-            imagenes: [
-                "../Img/Extras/adaptadores1.jpg"
-            ],
-            descripcion: "Kit de spacers y adaptadores universales. Para ajustes precisos en sistemas de escape.",
-            especificaciones: {
-                material: "Acero Inoxidable",
-                tamaños: "Múltiples",
-                cantidad: "12 piezas",
-                espesor: "0.5-2 mm"
-            }
-        }
     ]
 };
 

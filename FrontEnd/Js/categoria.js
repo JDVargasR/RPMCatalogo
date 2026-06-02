@@ -46,6 +46,17 @@ function displayProducts(productsToDisplay) {
     const container = document.getElementById('productsContainer');
     container.innerHTML = '';
 
+    if (currentCategory === 'Tuberia Aluminizada') {
+        container.classList.add('tuberia-grid');
+
+        productsToDisplay.forEach((product, index) => {
+            const card = createTuberiaCard(product, index);
+            container.appendChild(card);
+        });
+
+        return;
+    }
+
     if (productsToDisplay.length === 0) {
         container.innerHTML = '<p style="text-align: center; grid-column: 1/-1; padding: 2rem;">No hay productos disponibles en esta categoría.</p>';
         return;
@@ -82,6 +93,22 @@ function createProductCard(product, index) {
             <h3 class="product-name">${product.nombre}</h3>
             <p class="product-description">${product.descripcion.substring(0, 80)}...</p>
             <div class="product-price">₡${formatColones(product.precio)}</div>
+        </div>
+    `;
+
+    return card;
+}
+
+function createTuberiaCard(product, index) {
+    const card = document.createElement('article');
+    card.className = 'tuberia-card';
+    card.style.animation = `fadeIn 0.5s ease-out ${index * 0.08}s both`;
+
+    card.innerHTML = `
+        <div class="tuberia-card-body">
+            <div class="tuberia-card-label">Tamaño del tubo</div>
+            <div class="tuberia-card-size">${product.tamano_tubo || 'Tamaño aquí'}</div>
+            <div class="tuberia-card-price">₡${formatColones(product.precio)}</div>
         </div>
     `;
 
@@ -326,6 +353,9 @@ function setupMenuToggle() {
 
 function setupModal() {
     const modal = document.getElementById('productModal');
+    if (!modal) {
+        return;
+    }
     
     modal.addEventListener('click', (event) => {
         if (event.target === modal) {
