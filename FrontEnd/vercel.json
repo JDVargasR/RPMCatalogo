@@ -46,6 +46,14 @@
       "destination": "/Html/Flexibles.html"
     },
     {
+      "source": "/frontend/tuberia-aluminizada",
+      "destination": "/Html/TuberiaAluminizada.html"
+    },
+    {
+      "source": "/frontend/silenciadores-aluminizados",
+      "destination": "/Html/SilenciadoresAluminizados.html"
+    },
+    {
       "source": "/frontend/accesorios",
       "destination": "/Html/Accesorios.html"
     },
@@ -64,6 +72,14 @@
     {
       "source": "/flexibles",
       "destination": "/Html/Flexibles.html"
+    },
+    {
+      "source": "/tuberia-aluminizada",
+      "destination": "/Html/TuberiaAluminizada.html"
+    },
+    {
+      "source": "/silenciadores-aluminizados",
+      "destination": "/Html/SilenciadoresAluminizados.html"
     },
     {
       "source": "/accesorios",

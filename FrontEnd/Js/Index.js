@@ -39,6 +39,8 @@ function navigateToCategory(category) {
             Silenciadores: 'Html/Silenciadores.html',
             Catalizadores: 'Html/Catalizadores.html',
             Flexibles: 'Html/Flexibles.html',
+            'Tuberia Aluminizada': 'Html/TuberiaAluminizada.html',
+            'Silenciadores Aluminizados': 'Html/SilenciadoresAluminizados.html',
             Accesorios: 'Html/Accesorios.html',
             Extras: 'Html/Extras.html'
         };
@@ -52,6 +54,8 @@ function navigateToCategory(category) {
         Silenciadores: `${frontendPrefix}/silenciadores`,
         Catalizadores: `${frontendPrefix}/catalizadores`,
         Flexibles: `${frontendPrefix}/flexibles`,
+        'Tuberia Aluminizada': `${frontendPrefix}/tuberia-aluminizada`,
+        'Silenciadores Aluminizados': `${frontendPrefix}/silenciadores-aluminizados`,
         Accesorios: `${frontendPrefix}/accesorios`,
         Extras: `${frontendPrefix}/extras`
     };
