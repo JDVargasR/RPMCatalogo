@@ -1,0 +1,98 @@
+{
+  "FrontEnd/Css/estilos.css": {
+    "mtime": 1796497021.6961186,
+    "seen": 1796500073.4016068,
+    "ast_hash": "2b9695a0c09ff1bfee5622f3f3051807",
+    "semantic_hash": "2b9695a0c09ff1bfee5622f3f3051807"
+  },
+  "FrontEnd/Js/app.js": {
+    "mtime": 1796497021.6971219,
+    "seen": 1796500073.4016118,
+    "ast_hash": "ab05b6ec605bebdb7198eb1f624a1a5f",
+    "semantic_hash": "ab05b6ec605bebdb7198eb1f624a1a5f"
+  },
+  "FrontEnd/Js/catalogo/accesorios.js": {
+    "mtime": 1796496330.6846776,
+    "seen": 1796500073.4016144,
+    "ast_hash": "85ee28c91c7f0f224048003fad828655",
+    "semantic_hash": "85ee28c91c7f0f224048003fad828655"
+  },
+  "FrontEnd/Js/catalogo/catalizadores.js": {
+    "mtime": 1796494906.2901025,
+    "seen": 1796500073.4016159,
+    "ast_hash": "19951658d8d40378411227da6f6847e4",
+    "semantic_hash": "19951658d8d40378411227da6f6847e4"
+  },
+  "FrontEnd/Js/catalogo/extras.js": {
+    "mtime": 1796494906.6169138,
+    "seen": 1796500073.4016175,
+    "ast_hash": "8a854cd76e7d2a409692687fd6359d3b",
+    "semantic_hash": "8a854cd76e7d2a409692687fd6359d3b"
+  },
+  "FrontEnd/Js/catalogo/flexibles.js": {
+    "mtime": 1796494906.372463,
+    "seen": 1796500073.4016185,
+    "ast_hash": "fdd0fb7becbb52965cf936c2aa27b96a",
+    "semantic_hash": "fdd0fb7becbb52965cf936c2aa27b96a"
+  },
+  "FrontEnd/Js/catalogo/silenciadores-aluminizados.js": {
+    "mtime": 1796494906.2013693,
+    "seen": 1796500073.4016197,
+    "ast_hash": "32af599e978bac9fa6975c5e6f672b3e",
+    "semantic_hash": "32af599e978bac9fa6975c5e6f672b3e"
+  },
+  "FrontEnd/Js/catalogo/silenciadores.js": {
+    "mtime": 1796494906.6962228,
+    "seen": 1796500073.4016204,
+    "ast_hash": "01eee5c46091d20f149a54e4fec921e9",
+    "semantic_hash": "01eee5c46091d20f149a54e4fec921e9"
+  },
+  "FrontEnd/Js/catalogo/tuberia-aluminizada.js": {
+    "mtime": 1796494906.5377662,
+    "seen": 1796500073.4016216,
+    "ast_hash": "3155f4fddc1a7da124902be33582f9f6",
+    "semantic_hash": "3155f4fddc1a7da124902be33582f9f6"
+  },
+  "FrontEnd/Js/config.js": {
+    "mtime": 1796494822.6048691,
+    "seen": 1796500073.4016228,
+    "ast_hash": "4517c92b2187b6b41e98d01e4ce1962f",
+    "semantic_hash": "4517c92b2187b6b41e98d01e4ce1962f"
+  },
+  "FrontEnd/vercel.json": {
+    "mtime": 1796495163.0322697,
+    "seen": 1796500073.401624,
+    "ast_hash": "ee9beccac7f05640fbcfe864b5867637",
+    "semantic_hash": "ee9beccac7f05640fbcfe864b5867637"
+  },
+  "tools/optimizar_imagenes.py": {
+    "mtime": 1796494815.1756942,
+    "seen": 1796500073.4016256,
+    "ast_hash": "7421f5d9ac35b9b465eff31f09952db4",
+    "semantic_hash": "7421f5d9ac35b9b465eff31f09952db4"
+  },
+  "vercel.json": {
+    "mtime": 1796495163.0312643,
+    "seen": 1796500073.4016266,
+    "ast_hash": "3032e291f85766f4ba7ccb114d3f3141",
+    "semantic_hash": "3032e291f85766f4ba7ccb114d3f3141"
+  },
+  "FrontEnd/Index.html": {
+    "mtime": 1796496180.1190937,
+    "seen": 1796500073.4016275,
+    "ast_hash": "ca946207b87beec85744a9a915ecb35d",
+    "semantic_hash": "ca946207b87beec85744a9a915ecb35d"
+  },
+  "Index.html": {
+    "mtime": 1796495172.4412925,
+    "seen": 1796500073.4016287,
+    "ast_hash": "06a96d6d5eb0461f68b75a427dfbca46",
+    "semantic_hash": "06a96d6d5eb0461f68b75a427dfbca46"
+  },
+  "README.md": {
+    "mtime": 1796496330.6846776,
+    "seen": 1796500073.4016297,
+    "ast_hash": "0d604735884afe54a3dd5f6d3cb72d2f",
+    "semantic_hash": "0d604735884afe54a3dd5f6d3cb72d2f"
+  }
+}
