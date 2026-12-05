@@ -263,7 +263,7 @@
                         <p>${esc(CFG.eslogan)}</p>
                         <form class="buscador buscador-grande" data-buscador role="search">
                             <input type="search" name="q" placeholder="Ej: catalizador OBD II, flexible 2 1/4, V-Band…" aria-label="Buscar productos" autocomplete="off">
-                            <button type="submit" class="btn btn-primario">${ICONOS.buscar}<span>Buscar</span></button>
+                            <button type="submit" class="btn btn-primario btn-icono" aria-label="Buscar">${ICONOS.buscar}</button>
                         </form>
                         <div class="hero-datos">
                             <div><b>${total}</b><span>productos</span></div>
@@ -313,13 +313,13 @@
                 <div class="herramientas">
                     <label class="buscador buscador-local">
                         ${ICONOS.buscar}
-                        <input type="search" placeholder="Filtrar en ${esc(cat.nombre.toLowerCase())}…" data-control="texto" aria-label="Filtrar productos">
+                        <input type="search" placeholder="Filtrar…" data-control="texto" aria-label="Filtrar productos">
                     </label>
                     <select data-control="orden" aria-label="Ordenar">
-                        <option value="defecto">Orden recomendado</option>
-                        <option value="precio-asc">Precio: menor a mayor</option>
-                        <option value="precio-desc">Precio: mayor a menor</option>
-                        <option value="nombre">Nombre: A-Z</option>
+                        <option value="defecto">Recomendado</option>
+                        <option value="precio-asc">Menor precio</option>
+                        <option value="precio-desc">Mayor precio</option>
+                        <option value="nombre">Nombre A-Z</option>
                     </select>
                     ${valoresFiltro.length > 1 ? `
                     <div class="chips" role="group" aria-label="Filtrar por ${esc(etiqueta(cat.filtro))}">
