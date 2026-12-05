@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RPM Silenciadores | Catálogo Virtual</title>
     <script>
-        // Redirigir inmediatamente a /frontend (canónico)
-        window.location.href = '/frontend';
+        // En Vercel la URL canónica es /frontend; abierto desde el disco va directo al archivo
+        window.location.replace(location.protocol === 'file:' ? 'FrontEnd/Index.html' + location.hash : '/frontend' + location.hash);
     </script>
     <style>
         body {

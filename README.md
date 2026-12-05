@@ -1,163 +1,98 @@
-# RPM Autopartes - Catálogo Virtual
+# RPM Silenciadores — Catálogo
 
-## Descripción del Proyecto
+Catálogo web (sin frameworks ni compilación) de silenciadores, catalizadores, flexibles, accesorios y tubería.
+Es una sola página que funciona en celular, tablet y computadora.
 
-RPM Autopartes es un catálogo virtual responsive para una empresa dedicada a la fabricación y distribución de silenciadores, catalizadores, flexibles, accesorios y componentes para vehículos. La plataforma permite a los usuarios explorar productos organizados por categorías con funcionalidades interactivas como modal expandible y vista adaptable a diferentes dispositivos.
-
-## Características Principales
-
-✅ **Página Principal (Index)** - Diseño atractivo con navegación y presentación de categorías
-✅ **5 Categorías** - Silenciadores, Catalizadores, Flexibles, Accesorios y Extras
-✅ **Tarjetas de Productos** - Visualización clara de producto, precio y descripción
-✅ **Modal Expandible** - Visualización detallada con galería de imágenes y especificaciones
-✅ **Responsive Design** - Compatible con dispositivos móviles, tablets y desktop
-✅ **Ordenamiento** - Por precio (ascendente/descendente) y por nombre (A-Z / Z-A)
-✅ **Vistas Dinámicas** - Vista de cuadrícula y vista de lista
-✅ **Galería de Imágenes** - Múltiples imágenes por producto con navegación
-✅ **Favorites** - Sistema de favoritos con almacenamiento en localStorage
-✅ **Menú Responsivo** - Menú hamburguesa para dispositivos móviles
-
-## Estructura de Archivos
+## Estructura
 
 ```
 FrontEnd/
-├── Index.html                 # Página principal
-├── Css/
-│   ├── Index.css              # Estilos principales y responsive
-│   └── categoria.css          # Estilos de la página de categoría
+├── Index.html                 ← La única página del sitio
+├── Css/estilos.css            ← Todo el diseño (colores de marca al inicio, en :root)
 ├── Js/
-│   ├── Index.js               # Funcionalidad de página principal
-│   ├── categoria.js           # Lógica de categorías y modal
-│   └── data/
-│       └── productos.js       # Base de datos de productos
-├── Html/
-│   └── categoria.html         # Página de categoría
+│   ├── config.js              ← Datos del negocio y ORDEN de las categorías
+│   ├── app.js                 ← Lógica (no hace falta tocarlo para agregar productos)
+│   └── catalogo/              ← UN archivo por categoría
+│       ├── catalizadores.js
+│       ├── flexibles.js
+│       └── ...
 └── Img/
-    ├── Logo/
-    │   └── logo.png           # Logo de la empresa
-    ├── Silenciadores/         # Imágenes de silenciadores
-    ├── Catalizadores/         # Imágenes de catalizadores
-    ├── Flexibles/             # Imágenes de flexibles
-    ├── Accesorios/            # Imágenes de accesorios
-    └── Extras/                # Imágenes de extras
+    ├── Catalizadores/...      ← Fotos originales
+    ├── _min/  _med/           ← Versiones livianas (se generan solas, no editar)
+tools/
+└── optimizar_imagenes.py      ← Genera _min y _med
 ```
 
-## Colores Utilizados
+## Agregar un producto
 
-- **Primario**: #1a1a2e (Azul oscuro) - Header, títulos
-- **Secundario**: #d63031 (Rojo) - Botones, acentos
-- **Terciario**: #f39c12 (Naranja) - Enlaces, detalles
-- **Fondo Claro**: #ecf0f1 (Gris claro) - Fondos secundarios
-- **Blanco**: #ffffff - Fondos principales, texto claro
+1. Copia las fotos a la carpeta de la categoría, por ejemplo `FrontEnd/Img/Catalizadores/D700/`.
+2. Abre el archivo de la categoría (ej. `FrontEnd/Js/catalogo/catalizadores.js`) y agrega un bloque dentro de `productos`:
 
-## Cómo Usar
-
-### 1. Acceder a la Página Principal
-Abre `Index.html` en tu navegador. Verás:
-- Header con navegación
-- Hero section con bienvenida
-- Grid de categorías (5 tarjetas)
-- Footer con información de contacto
-
-### 2. Explorar Categorías
-Haz click en cualquier categoría para ir a la página de productos. Verás:
-- Breadcrumb de navegación
-- Filtros de ordenamiento y vista
-- Grid de productos con tarjetas
-
-### 3. Ver Detalles del Producto
-Haz click en "Ver Detalles" en cualquier tarjeta para:
-- Abrir un modal elegante y expandible
-- Ver galería de imágenes del producto
-- Revisar especificaciones técnicas
-- Seleccionar cantidad
-- Agregar al carrito
-
-### 4. Funcionalidades Interactivas
-- **Ordenar**: Selecciona por precio o nombre
-- **Cambiar Vista**: Toggle entre cuadrícula y lista
-- **Favoritos**: Click en el corazón para guardar productos
-- **Contacto**: Botón para enviar consulta por email
-
-## Responsive Breakpoints
-
-- **Desktop** (1200px+): Layout completo con navegación horizontal
-- **Tablet** (768px - 1199px): Ajustes de espaciado y tamaño de elementos
-- **Móvil** (480px - 767px): Menú hamburguesa, una columna
-- **Móvil Pequeño** (<480px): Optimizado para pantallas muy pequeñas
-
-## Personalización
-
-### Agregar Productos
-Edita `Js/data/productos.js`:
-```javascript
+```js
 {
-    id: 1,
-    nombre: "Nombre del Producto",
-    precio: 999.99,
-    imagen: "../Img/categoria/imagen.jpg",
-    imagenes: [/* array de imágenes */],
-    descripcion: "Descripción del producto",
-    especificaciones: {
-        propiedad: "valor"
-    }
-}
+    nombre: 'Catalizador D700 OBD II - 3000CC',
+    precio: 48000,                       // sin precio => muestra "Consultar"
+    fotos: ['D700/Frontal.jpeg', 'D700/Lateral.jpeg'],   // relativas a `carpeta`; la 1ª es la principal
+    descripcion: 'Texto que aparece en el detalle.',
+    especificaciones: { tipo: 'OBD II', largo: '13"' },
+},
 ```
 
-### Cambiar Colores
-Edita las variables CSS en `Css/Index.css`:
-```css
-:root {
-    --primary-color: #1a1a2e;
-    --secondary-color: #d63031;
-    --accent-color: #f39c12;
-    /* ... */
-}
+3. Corre `python tools/optimizar_imagenes.py` (requiere `pip install pillow`).
+   Si se te olvida, el sitio igual funciona usando las fotos originales, solo carga más lento.
+
+Campos opcionales de un producto:
+
+| Campo    | Para qué sirve |
+|----------|----------------|
+| `grupo`  | Lo pone bajo un subtítulo dentro de la categoría (ej. `'Redondos'`). |
+| `id`     | Identificador del enlace. Si no se pone se genera del nombre. Ponlo si vas a renombrar un producto y quieres que los enlaces viejos sigan sirviendo. |
+
+## Agregar una categoría nueva
+
+1. Crea `FrontEnd/Js/catalogo/mi-categoria.js` (copia uno existente como base):
+
+```js
+RPM.categoria({
+    slug: 'mi-categoria',                // igual al nombre del archivo; se usa en la URL
+    nombre: 'Mi Categoría',
+    descripcion: 'Texto corto para la tarjeta y el encabezado.',
+    carpeta: 'MiCategoria',              // carpeta dentro de FrontEnd/Img
+    filtro: 'bocas',                     // opcional: botones para filtrar por esa especificación (o 'grupo')
+    grupos: ['Tipo A', 'Tipo B'],        // opcional: orden de los subtítulos
+    comunes: { garantia: 'Ante defectos de fábrica' },   // opcional: specs que comparten todos
+    // vista: 'lista', portada: 'foto.png' // opcional: tabla de precios con una sola foto (como Tubería)
+    // oculta: true                        // opcional: no aparece en el menú
+    productos: [ /* ... */ ],
+});
 ```
 
-### Agregar Imágenes
-1. Crea carpetas en `Img/` según la categoría
-2. Coloca las imágenes con nombres descriptivos
-3. Actualiza las rutas en `productos.js`
+2. Agrega `'mi-categoria'` a la lista `categorias` en `FrontEnd/Js/config.js` (ahí defines el orden).
 
-## Funcionalidades en Desarrollo
+Listo: aparece sola en el inicio, en el menú, en el pie de página y en el buscador.
 
-- Carrito de compras completo con localStorage
-- Sistema de login/registro
-- Página de checkout
-- Historial de pedidos
-- Integración con pasarela de pago
-- Buscador global
-- Filtros avanzados (precio, material, etc.)
-- Comentarios y calificaciones
-- Sistema de wishlist compartible
+## Cambiar teléfono, correo o redes
 
-## Requerimientos Técnicos
+Todo está en `FrontEnd/Js/config.js`.
 
-- Navegador moderno (Chrome, Firefox, Safari, Edge)
-- Soporte para:
-  - CSS Grid y Flexbox
-  - JavaScript ES6+
-  - localStorage API
-  - Intersection Observer API
+## Probar en local
 
-## Notas de Desarrollo
+Abre `FrontEnd/Index.html` en el navegador (doble clic) o, mejor, sirve la carpeta:
 
-- Los datos de productos se cargan desde `productos.js`
-- Se utiliza localStorage para guardar favoritos
-- Las imágenes usan placeholders si no existen
-- Los modales se pueden cerrar con Escape o click fuera
-- El diseño es mobile-first
+```
+cd FrontEnd
+python -m http.server 8000
+```
 
-## Contacto
+y entra a http://localhost:8000
 
-Para soporte o consultas sobre el catálogo:
-- 📞 +1 (555) 123-4567
-- 📧 info@rpautopartes.com
-- 🌐 www.rpautopartes.com
+## URLs
 
----
+| URL | Qué muestra |
+|-----|-------------|
+| `/frontend` | Inicio |
+| `/frontend#/catalizadores` | Una categoría |
+| `/frontend#/catalizadores/catalizador-d100-obd-i-1800cc` | Un producto (se puede compartir) |
+| `/frontend#/buscar/v-band` | Búsqueda |
 
-**Versión**: 1.0
-**Última actualización**: Mayo 2026
-**Licencia**: Todos los derechos reservados © RPM Autopartes
+Las URLs antiguas (`/frontend/catalizadores`, `/FrontEnd/Html/Catalizadores.html`, etc.) redirigen a las nuevas desde `vercel.json`.

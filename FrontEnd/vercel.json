@@ -1,93 +1,194 @@
 {
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/frontend/silenciadores",
+      "destination": "/frontend#/silenciadores",
+      "permanent": true
+    },
+    {
+      "source": "/silenciadores",
+      "destination": "/frontend#/silenciadores",
+      "permanent": true
+    },
+    {
+      "source": "/Html/Silenciadores.html",
+      "destination": "/frontend#/silenciadores",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/Silenciadores.html",
+      "destination": "/frontend#/silenciadores",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/Silenciadores.html",
+      "destination": "/frontend#/silenciadores",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/catalizadores",
+      "destination": "/frontend#/catalizadores",
+      "permanent": true
+    },
+    {
+      "source": "/catalizadores",
+      "destination": "/frontend#/catalizadores",
+      "permanent": true
+    },
+    {
+      "source": "/Html/Catalizadores.html",
+      "destination": "/frontend#/catalizadores",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/Catalizadores.html",
+      "destination": "/frontend#/catalizadores",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/Catalizadores.html",
+      "destination": "/frontend#/catalizadores",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/flexibles",
+      "destination": "/frontend#/flexibles",
+      "permanent": true
+    },
+    {
+      "source": "/flexibles",
+      "destination": "/frontend#/flexibles",
+      "permanent": true
+    },
+    {
+      "source": "/Html/Flexibles.html",
+      "destination": "/frontend#/flexibles",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/Flexibles.html",
+      "destination": "/frontend#/flexibles",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/Flexibles.html",
+      "destination": "/frontend#/flexibles",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/tuberia-aluminizada",
+      "destination": "/frontend#/tuberia-aluminizada",
+      "permanent": true
+    },
+    {
+      "source": "/tuberia-aluminizada",
+      "destination": "/frontend#/tuberia-aluminizada",
+      "permanent": true
+    },
+    {
+      "source": "/Html/TuberiaAluminizada.html",
+      "destination": "/frontend#/tuberia-aluminizada",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/TuberiaAluminizada.html",
+      "destination": "/frontend#/tuberia-aluminizada",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/TuberiaAluminizada.html",
+      "destination": "/frontend#/tuberia-aluminizada",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/silenciadores-aluminizados",
+      "destination": "/frontend#/silenciadores-aluminizados",
+      "permanent": true
+    },
+    {
+      "source": "/silenciadores-aluminizados",
+      "destination": "/frontend#/silenciadores-aluminizados",
+      "permanent": true
+    },
+    {
+      "source": "/Html/SilenciadoresAluminizados.html",
+      "destination": "/frontend#/silenciadores-aluminizados",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/SilenciadoresAluminizados.html",
+      "destination": "/frontend#/silenciadores-aluminizados",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/SilenciadoresAluminizados.html",
+      "destination": "/frontend#/silenciadores-aluminizados",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/accesorios",
+      "destination": "/frontend#/accesorios",
+      "permanent": true
+    },
+    {
+      "source": "/accesorios",
+      "destination": "/frontend#/accesorios",
+      "permanent": true
+    },
+    {
+      "source": "/Html/Accesorios.html",
+      "destination": "/frontend#/accesorios",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/Accesorios.html",
+      "destination": "/frontend#/accesorios",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/Accesorios.html",
+      "destination": "/frontend#/accesorios",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/extras",
+      "destination": "/frontend#/extras",
+      "permanent": true
+    },
+    {
+      "source": "/extras",
+      "destination": "/frontend#/extras",
+      "permanent": true
+    },
+    {
+      "source": "/Html/Extras.html",
+      "destination": "/frontend#/extras",
+      "permanent": true
+    },
+    {
+      "source": "/FrontEnd/Html/Extras.html",
+      "destination": "/frontend#/extras",
+      "permanent": true
+    },
+    {
+      "source": "/frontend/Html/Extras.html",
+      "destination": "/frontend#/extras",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
       "destination": "/Index.html"
     },
     {
-      "source": "/index.html",
-      "destination": "/Index.html"
-    },
-    {
-      "source": "/Css/:path*",
-      "destination": "/Css/:path*"
-    },
-    {
-      "source": "/Js/:path*",
-      "destination": "/Js/:path*"
-    },
-    {
-      "source": "/Img/:path*",
-      "destination": "/Img/:path*"
-    },
-    {
-      "source": "/Html/:path*",
-      "destination": "/Html/:path*"
-    },
-    {
       "source": "/frontend",
       "destination": "/Index.html"
     },
     {
-      "source": "/frontend/",
+      "source": "/FrontEnd",
       "destination": "/Index.html"
-    },
-    {
-      "source": "/frontend/silenciadores",
-      "destination": "/Html/Silenciadores.html"
-    },
-    {
-      "source": "/frontend/catalizadores",
-      "destination": "/Html/Catalizadores.html"
-    },
-    {
-      "source": "/frontend/flexibles",
-      "destination": "/Html/Flexibles.html"
-    },
-    {
-      "source": "/frontend/tuberia-aluminizada",
-      "destination": "/Html/TuberiaAluminizada.html"
-    },
-    {
-      "source": "/frontend/silenciadores-aluminizados",
-      "destination": "/Html/SilenciadoresAluminizados.html"
-    },
-    {
-      "source": "/frontend/accesorios",
-      "destination": "/Html/Accesorios.html"
-    },
-    {
-      "source": "/frontend/extras",
-      "destination": "/Html/Extras.html"
-    },
-    {
-      "source": "/silenciadores",
-      "destination": "/Html/Silenciadores.html"
-    },
-    {
-      "source": "/catalizadores",
-      "destination": "/Html/Catalizadores.html"
-    },
-    {
-      "source": "/flexibles",
-      "destination": "/Html/Flexibles.html"
-    },
-    {
-      "source": "/tuberia-aluminizada",
-      "destination": "/Html/TuberiaAluminizada.html"
-    },
-    {
-      "source": "/silenciadores-aluminizados",
-      "destination": "/Html/SilenciadoresAluminizados.html"
-    },
-    {
-      "source": "/accesorios",
-      "destination": "/Html/Accesorios.html"
-    },
-    {
-      "source": "/extras",
-      "destination": "/Html/Extras.html"
     }
   ]
 }
