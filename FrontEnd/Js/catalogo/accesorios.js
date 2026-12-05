@@ -29,6 +29,7 @@ RPM.categoria({
         {
             nombre: 'V-Band 3"',
             grupo: 'V-Band',
+            zoom: 1.35,                       // la abrazadera se ve pequeña en la foto
             precio: 15000,
             fotos: ['VBands/V_Band3/V_Band3.png', 'VBands/V_Band3/V_Band3Horizontal.png'],
             descripcion: 'Abrazadera V-Band de 3 pulgadas, material de alta calidad para un sellado perfecto en sistemas de escape.',
@@ -37,6 +38,7 @@ RPM.categoria({
         {
             nombre: 'V-Band 2 1/2"',
             grupo: 'V-Band',
+            zoom: 1.35,                       // la abrazadera se ve pequeña en la foto
             precio: 13000,
             fotos: ['VBands/V_Band212/V_Band212.png', 'VBands/V_Band212/V_Band212Horizontal.png'],
             descripcion: 'Abrazadera V-Band de 2 1/2 pulgadas, material de alta calidad para un sellado perfecto en sistemas de escape.',
@@ -45,6 +47,7 @@ RPM.categoria({
         {
             nombre: 'V-Band 2 1/4"',
             grupo: 'V-Band',
+            zoom: 1.35,                       // la abrazadera se ve pequeña en la foto
             precio: 12500,
             fotos: ['VBands/V_Band214/V_Band214.png', 'VBands/V_Band214/V_Band214Horizontal.png'],
             descripcion: 'Abrazadera V-Band de 2 1/4 pulgadas, material de alta calidad para un sellado perfecto en sistemas de escape.',
@@ -53,6 +56,7 @@ RPM.categoria({
         {
             nombre: 'V-Band 2"',
             grupo: 'V-Band',
+            zoom: 1.35,                       // la abrazadera se ve pequeña en la foto
             precio: 12000,
             fotos: ['VBands/V_Band2/V_Band2.png', 'VBands/V_Band2/V_Band2Horizontal.png'],
             descripcion: 'Abrazadera V-Band de 2 pulgadas, material de alta calidad para un sellado perfecto en sistemas de escape.',

@@ -46,6 +46,7 @@ Campos opcionales de un producto:
 | Campo    | Para qué sirve |
 |----------|----------------|
 | `grupo`  | Lo pone bajo un subtítulo dentro de la categoría (ej. `'Redondos'`). |
+| `zoom`   | Acerca la foto en la tarjeta si el producto se ve pequeño (ej. `1.3`). Solo afecta la tarjeta, no el detalle. |
 | `id`     | Identificador del enlace. Si no se pone se genera del nombre. Ponlo si vas a renombrar un producto y quieres que los enlaces viejos sigan sirviendo. |
 
 ## Agregar una categoría nueva

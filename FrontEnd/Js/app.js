@@ -150,6 +150,11 @@
             `${clase ? ` class="${clase}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}>`;
     }
 
+    document.addEventListener('load', (e) => {
+        const el = e.target;
+        if (el.tagName === 'IMG' && el.naturalWidth > el.naturalHeight * 1.1) el.classList.add('horizontal');
+    }, true);
+
     document.addEventListener('error', (e) => {
         const el = e.target;
         if (el.tagName !== 'IMG') return;
@@ -210,22 +215,20 @@
     // Componentes
     // ------------------------------------------------------------
     function tarjetaProducto(p, { mostrarCategoria = false } = {}) {
-        const etiquetas = Object.values(p.propias)
+        const meta = Object.values(p.propias)
             .filter((v) => String(v).length <= 22)
             .slice(0, 2)
-            .map((v) => `<li>${esc(v)}</li>`).join('');
+            .map(esc).join(' · ');
         const cat = categorias.get(p.categoria);
+        const zoom = p.zoom ? ` style="--zoom:${Number(p.zoom) || 1}"` : '';
         return `
             <a class="tarjeta" href="#/${p.categoria}/${p.id}">
-                <div class="tarjeta-img">${img(p.fotos[0], '_min', { alt: p.nombre })}</div>
+                <div class="tarjeta-img"${zoom}>${img(p.fotos[0], '_min', { alt: p.nombre })}</div>
                 <div class="tarjeta-cuerpo">
                     ${mostrarCategoria ? `<span class="tarjeta-cat">${esc(cat.nombre)}</span>` : ''}
                     <h3>${esc(p.nombre)}</h3>
-                    ${etiquetas ? `<ul class="etiquetas">${etiquetas}</ul>` : ''}
-                    <div class="tarjeta-pie">
-                        <span class="precio">${precio(p.precio)}</span>
-                        <span class="tarjeta-ver">Ver ${ICONOS.flechaDer}</span>
-                    </div>
+                    ${meta ? `<p class="tarjeta-meta">${meta}</p>` : ''}
+                    <span class="precio">${precio(p.precio)}</span>
                 </div>
             </a>`;
     }
@@ -448,7 +451,7 @@
                 <button type="button" class="modal-cerrar" data-cerrar aria-label="Cerrar">${ICONOS.cerrar}</button>
                 <div class="galeria">
                     <div class="galeria-pista" tabindex="0" aria-label="Fotos del producto">
-                        ${fotos.map((f, i) => `<figure data-i="${i}">${img(f, '_med', { alt: `${p.nombre} - foto ${i + 1}`, lazy: i > 0 })}</figure>`).join('')}
+                        ${fotos.map((f, i) => `<figure data-i="${i}"${f ? ` style="--fondo-img:url('${esc(new URL(rutaImagen(f, '_min'), document.baseURI).href)}')"` : ''}>${img(f, '_med', { alt: `${p.nombre} - foto ${i + 1}`, lazy: i > 0 })}</figure>`).join('')}
                     </div>
                     ${fotos.length > 1 ? `
                         <button type="button" class="galeria-flecha izq" data-mover="-1" aria-label="Foto anterior">${ICONOS.flechaIzq}</button>
